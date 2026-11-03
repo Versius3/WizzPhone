@@ -1,4 +1,5 @@
-WizzPhone 2.9.3 — What's new
+WizzPhone 2.9.4 — What's new
 
-• On-Call list: the 📞 button at the top shows who is on call right now for each team, with their phone number.
-• AMOS eSign: the username is turned into lowercase as you type, and the generated script always uses the lowercase form.
+• On-Call: when a team changes person during the week (e.g. Web support), the list shows who is on call today, with their number — and under it, who covers which days.
+• On-Call: lines where the list says "me" now show David Koncz with his phone number.
+• On-Call: the sender's e-mail address no longer appears as an extra row.
