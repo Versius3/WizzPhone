@@ -1,5 +1,3 @@
-WizzPhone 2.9.4 — What's new
+WizzPhone 2.9.5 — What’s new
 
-• On-Call: when a team changes person during the week (e.g. Web support), the list shows who is on call today, with their number — and under it, who covers which days.
-• On-Call: lines where the list says "me" now show David Koncz with his phone number.
-• On-Call: the sender's e-mail address no longer appears as an extra row.
+• On-Call: new “On-call hours” button — shows when each team’s on-call period starts and ends (weekdays, weekend, weekend handover).
