@@ -1,3 +1,4 @@
-WizzPhone 2.9.5 — What’s new
+WizzPhone 2.9.6 — What’s new
 
-• On-Call: new “On-call hours” button — shows when each team’s on-call period starts and ends (weekdays, weekend, weekend handover).
+• Opening tickets: when WizzPhone has to look up the Affected System in the list, it now finds it reliably — far fewer tickets should stop and ask you to pick the Affected System by hand.
+• Report a Bug or Idea: reports now include the WizzPhone version and the details of the Affected System step, so problems can be tracked down faster.
