@@ -1,4 +1,5 @@
-WizzPhone 2.9.6 — What’s new
+WizzPhone 2.9.8 — What’s new
 
-• Opening tickets: when WizzPhone has to look up the Affected System in the list, it now finds it reliably — far fewer tickets should stop and ask you to pick the Affected System by hand.
-• Report a Bug or Idea: reports now include the WizzPhone version and the details of the Affected System step, so problems can be tracked down faster.
+• New Skies password reset: when “NSK pw reset” is ticked, the ticket’s Affected End User is now GROUNDOPS instead of the person you typed in. The user ID still appears in the ticket summary.
+• Duplicate ticket warning: if you open a ticket for the same person with the same issue within 24 hours, WizzPhone shows the earlier ticket number and asks whether you really want a new one.
+• Handover reminder: at 18:05 a reminder pops up to send out the handover.
